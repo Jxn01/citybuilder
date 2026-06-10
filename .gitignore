@@ -1,8 +1,24 @@
-.idea
-.gradle
-.xml
-.mf
-/nbproject
+# Build output
+/build/
+/bin/
+/out/
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+/nbproject/
 .nbproject*
-/bin
-/build
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
